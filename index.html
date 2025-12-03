@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Calculator app</title>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="calculator">
+      <div class="header">
+        <h1>calc</h1>
+        <div class="theme-switcher">
+          <span class="theme-label">THEME</span>
+          <div class="toggle-group">
+            <span class="toggle-option">1</span>
+            <span class="toggle-option">2</span>
+            <span class="toggle-option">3</span>
+          </div>
+          <input type="radio" id="theme1" name="theme" value="1" checked>
+          <input type="radio" id="theme2" name="theme" value="2">
+          <input type="radio" id="theme3" name="theme" value="3">
+          <label for="theme1"></label>
+          <label for="theme2"></label>
+          <label for="theme3"></label>
+        </div>
+      </div>
+
+      <div class="screen">
+        <input type="text" class="display" id="display" value="0" readonly>
+      </div>
+
+      <div class="keypad">
+        <button class="btn num-btn" data-value="7">7</button>
+        <button class="btn num-btn" data-value="8">8</button>
+        <button class="btn num-btn" data-value="9">9</button>
+        <button class="btn del-btn" id="del">DEL</button>
+
+        <button class="btn num-btn" data-value="4">4</button>
+        <button class="btn num-btn" data-value="5">5</button>
+        <button class="btn num-btn" data-value="6">6</button>
+        <button class="btn operator-btn" data-operator="+">+</button>
+
+        <button class="btn num-btn" data-value="1">1</button>
+        <button class="btn num-btn" data-value="2">2</button>
+        <button class="btn num-btn" data-value="3">3</button>
+        <button class="btn operator-btn" data-operator="-">-</button>
+
+        <button class="btn num-btn" data-value=".">.</button>
+        <button class="btn num-btn" data-value="0">0</button>
+        <button class="btn operator-btn" data-operator="/">/</button>
+        <button class="btn operator-btn" data-operator="*">x</button>
+
+        <button class="btn reset-btn" id="reset">RESET</button>
+        <button class="btn equals-btn" id="equals">=</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Chandru S</a>.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
